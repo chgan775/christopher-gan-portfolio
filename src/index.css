@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas: #f7f7f5;
+    --surface: #ffffff;
+    --ink: #111111;
+    --ink-muted: #5c5c59;
+    --ink-subtle: #8c8c86;
+    --hairline: rgba(17, 17, 17, 0.08);
+    --hairline-strong: rgba(17, 17, 17, 0.14);
+    --accent: #10b981;
+    --accent-hover: #059669;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--canvas);
+    color: var(--ink);
+    scroll-behavior: auto;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--canvas);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  .font-mono-label {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Cuelume-inspired crisp white tactile surface */
+.cuelume-card {
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  box-shadow:
+    0 1px 2px rgba(17, 17, 17, 0.03),
+    0 8px 24px -12px rgba(17, 17, 17, 0.06);
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.cuelume-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: rgba(16, 185, 129, 0.35);
+  box-shadow:
+    0 2px 6px rgba(17, 17, 17, 0.04),
+    0 16px 32px -16px rgba(17, 17, 17, 0.1);
+}
+
+/* Subtle dot-grid fallback if WebGPU is unavailable for ShapeWaves */
+.hero-dots-fallback {
+  background-color: #f7f7f5;
+  background-image: radial-gradient(rgba(17, 17, 17, 0.16) 1.5px, transparent 1.5px);
+  background-size: 14px 14px;
+}
+
+/* Hero gentle fade-in on load */
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-rise {
+  animation: heroRise 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-rise-delay {
+  animation: heroRise 700ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-rise,
+  .animate-hero-rise-delay {
+    animation: none;
+  }
+}
+
+/* Lenis smooth scroll base rules */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
