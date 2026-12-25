@@ -31,28 +31,21 @@ export default function HobbiesSection() {
             return (
               <article
                 key={hobby.title}
-                className="cuelume-card cuelume-card-interactive group rounded-[20px] p-6 sm:p-7 flex flex-col justify-between min-h-[250px]"
+                className="cuelume-card cuelume-card-interactive group rounded-[20px] p-6 sm:p-7 flex flex-col"
               >
-                <div>
-                  <div className="flex items-center justify-between">
-                    <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-black/[0.08] bg-[#F7F7F5] text-[#111111] group-hover:border-[#10b981]/40 group-hover:text-[#059669] transition-colors">
-                      <Icon className="h-5 w-5" />
-                    </span>
-                    <span className="font-mono-label text-[12px] text-[#8c8c86]">{hobby.index}</span>
-                  </div>
-
-                  <h3 className="mt-7 text-[20px] font-semibold tracking-[-0.025em] text-[#111111]">
-                    {hobby.title}
-                  </h3>
-                  <p className="mt-2.5 text-[14.5px] leading-[1.65] text-[#5c5c59]">
-                    {hobby.description}
-                  </p>
+                <div className="flex items-center justify-between">
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-black/[0.08] bg-[#F7F7F5] text-[#111111] group-hover:border-[#10b981]/40 group-hover:text-[#059669] transition-colors">
+                    <Icon className="h-5 w-5" />
+                  </span>
+                  <span className="font-mono-label text-[12px] text-[#8c8c86]">{hobby.index}</span>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-black/[0.06] flex items-center justify-between text-[12px] font-mono-label text-[#8c8c86]">
-                  <span>off-screen</span>
-                  <span className="h-1.5 w-1.5 rounded-full bg-black/15 group-hover:bg-[#10b981] transition-colors" />
-                </div>
+                <h3 className="mt-7 text-[20px] font-semibold tracking-[-0.025em] text-[#111111]">
+                  {hobby.title}
+                </h3>
+                <p className="mt-2.5 text-[14.5px] leading-[1.65] text-[#5c5c59]">
+                  {hobby.description}
+                </p>
               </article>
             );
           })}
