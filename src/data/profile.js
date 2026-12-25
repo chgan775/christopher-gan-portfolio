@@ -75,37 +75,37 @@ export const profile = {
       items: ['Git & GitHub', 'Docker', 'VS Code', 'Figma', 'Linux', 'AWS', 'Replit', 'PyCharm']
     }
   ],
-  // Sample placeholder projects — swap these entries anytime with your own repositories and demos.
   projects: [
     {
       index: '01',
-      title: 'Campus Study Hub',
-      tag: 'Sample · Full-Stack Web App',
+      title: 'FuturePath AI',
+      tag: 'SDC Hackathon 2026 · Team Lead',
       description:
-        'A collaborative coursework workspace for university teams to organize module notes, deadlines, and shared study guides with role-based access.',
-      stack: ['React', 'FastAPI', 'Supabase', 'Tailwind CSS'],
-      githubUrl: 'https://github.com/chgan775',
-      liveUrl: null
+        'An explainable AI career guidance platform for students and fresh graduates. Uses weighted skill matching to rank tech careers, highlight skill gaps, and build exportable learning plans — led the team and built the frontend and Replit deployment.',
+      stack: ['Python', 'JavaScript', 'HTML/CSS', 'Replit'],
+      githubUrl: 'https://github.com/AhmedAlshafah/futurepath-ai',
+      liveUrl: 'https://futurepath-ai.replit.app/'
     },
     {
       index: '02',
-      title: 'TrailLog Journal',
-      tag: 'Sample · Web Platform',
+      title: 'ReUp System',
+      tag: 'Full-Stack Web Platform',
       description:
-        'A minimal hiking and photography logbook for recording trail difficulty, travel notes, and curated photo sets from weekend climbs.',
-      stack: ['Next.js', 'Node.js', 'MySQL', 'Tailwind CSS'],
-      githubUrl: 'https://github.com/chgan775',
+        'A multi-role upcycling and sustainability web platform featuring interactive quizzes, eco-challenges, verification workflows, and a rewards redemption shop across User, Specialist, Verifier, and Admin portals.',
+      stack: ['PHP', 'MySQL', 'JavaScript', 'HTML/CSS'],
+      githubUrl: 'https://github.com/Ccy-7/RWDD-ReUp_Website',
       liveUrl: null
     },
     {
       index: '03',
-      title: 'DevSnip Service',
-      tag: 'Sample · Backend API',
+      title: 'Next Project',
+      tag: 'Coming Soon',
       description:
-        'A containerized REST API and quick-search dashboard for saving, tagging, and sharing reusable Python, Java, and SQL snippets across devices.',
-      stack: ['Python', 'Express', 'Docker', 'SQL'],
+        'Slot reserved for my next featured project — adding details and links shortly. In the meantime, feel free to explore more of my work on GitHub.',
+      stack: ['In Progress'],
       githubUrl: 'https://github.com/chgan775',
-      liveUrl: null
+      liveUrl: null,
+      placeholder: true
     }
   ],
   socials: [

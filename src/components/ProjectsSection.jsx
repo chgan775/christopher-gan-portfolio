@@ -19,7 +19,7 @@ export default function ProjectsSection() {
 
           <div className="lg:col-span-5">
             <p className="text-[16px] leading-[1.65] text-[#5c5c59]">
-              Starter showcase cards structured and ready — swap in your own repositories and live demos whenever they are ready.
+              Hackathon builds, university software systems, and hands-on engineering work.
             </p>
           </div>
         </div>
@@ -28,7 +28,9 @@ export default function ProjectsSection() {
           {profile.projects.map(project => (
             <article
               key={project.title}
-              className="cuelume-card cuelume-card-interactive group rounded-[20px] p-6 sm:p-7 flex flex-col justify-between min-h-[340px]"
+              className={`cuelume-card cuelume-card-interactive group rounded-[20px] p-6 sm:p-7 flex flex-col justify-between min-h-[340px] ${
+                project.placeholder ? 'opacity-80 border-dashed' : ''
+              }`}
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
