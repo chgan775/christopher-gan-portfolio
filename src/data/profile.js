@@ -84,7 +84,7 @@ export const profile = {
         'An explainable AI career guidance platform for students and fresh graduates. Uses weighted skill matching to rank tech careers, highlight skill gaps, and build exportable learning plans — led the team and built the frontend and Replit deployment.',
       stack: ['Python', 'JavaScript', 'HTML/CSS', 'Replit'],
       githubUrl: 'https://github.com/AhmedAlshafah/futurepath-ai',
-      liveUrl: 'https://futurepath-ai.replit.app/'
+      liveUrl: 'https://futurepath-ai-nu.vercel.app'
     },
     {
       index: '02',
