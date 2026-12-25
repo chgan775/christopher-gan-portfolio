@@ -3,6 +3,7 @@ node_modules/
 
 # Production build
 dist/
+dist-single/
 
 # Logs
 npm-debug.log*

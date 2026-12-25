@@ -1,3 +1,5 @@
+import portraitCutout from '../assets/portrait-cutout.png';
+
 export const profile = {
   name: 'Christopher Gan Wei Hong',
   shortName: 'Christopher Gan',
@@ -5,7 +7,7 @@ export const profile = {
   role: 'Software Engineering Student',
   university: 'Asia Pacific University (APU)',
   location: 'Kuala Lumpur, Malaysia',
-  portraitSrc: '/images/portrait-cutout.png',
+  portraitSrc: portraitCutout,
   heroIntro:
     'Software Engineering student at Asia Pacific University (APU). I build full-stack web apps, reliable APIs, and clean interfaces — and spend my off-hours on trails, travelling, behind a camera, or playing games.',
   aboutHeading: 'Building practical software while exploring the world outside the screen.',
