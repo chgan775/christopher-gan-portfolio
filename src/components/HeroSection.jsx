@@ -36,26 +36,24 @@ export default function HeroSection({ onNavigate, wavesPaused }) {
         {!wavesFallback ? (
           <VisualErrorBoundary fallback={<div className="w-full h-full hero-dots-fallback" />}>
             <ShapeWaves
-              text=""
               shapes="circles"
               cellSize={10}
               dotSize={0.72}
-              color="#b4b4ae"
+              color="#b8b8b2"
               hoverColor="#10b981"
               backgroundColor="#f7f7f5"
-              speed={0.9}
-              scale={1.05}
-              contrast={1}
-              brightness={0.42}
+              speed={1.0}
+              scale={1.0}
+              contrast={1.1}
+              brightness={0.45}
               flow={0}
               direction={0}
-              fade={0.28}
+              fade={0.22}
               interactive={true}
-              splashRadius={44}
-              splashStrength={0.42}
-              glow={0}
+              splashRadius={56}
+              splashStrength={0.55}
               intro={true}
-              introDuration={1.6}
+              introDuration={1.5}
               paused={wavesPaused}
               onError={() => setWavesFallback(true)}
             />
@@ -69,7 +67,7 @@ export default function HeroSection({ onNavigate, wavesPaused }) {
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse 58% 62% at 28% 50%, rgba(247,247,245,0.92) 0%, rgba(247,247,245,0.68) 48%, rgba(247,247,245,0.0) 82%)'
+              'radial-gradient(ellipse 52% 56% at 28% 50%, rgba(247,247,245,0.82) 0%, rgba(247,247,245,0.48) 46%, rgba(247,247,245,0.0) 76%)'
           }}
         />
         <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-[#F7F7F5]" />
